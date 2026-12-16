@@ -85,9 +85,6 @@ button:disabled{opacity:.65;cursor:wait}
         maxlength="80"
         placeholder="无需联系可不填。"
       >
-      <div class="hint">
-        如果您需要车主联系您，请填写您的联系方式，以便于车主尽快回复，无需联系可不填。
-      </div>
     </div>
 
     <button id="submitBtn" type="submit">发送挪车通知</button>
@@ -125,8 +122,8 @@ form.addEventListener("submit", async (event) => {
   }
 
   button.disabled = true;
-  button.textContent = "正在发送…";
-  result.textContent = "正在提交通知，请稍候…";
+  button.textContent = "正在发送…（发送成功会有提示，发送时请勿关闭页面）";
+  result.textContent = "正在提交通知，请稍候…（若长时间未提示，可能网络繁忙，请耐心等待）";
   result.style.color = "#65727d";
 
   try {
